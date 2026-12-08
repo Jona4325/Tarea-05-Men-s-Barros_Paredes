@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F6F4EF"
+    tools:context=".MainActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#176B5B"
+        app:title="Sabores de Casa"
+        app:titleTextColor="#FFFFFF" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Explora el menú"
+                android:textColor="#18352E"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Una pequeña app de restaurante para aprender tres formas de navegar en Android."
+                android:textColor="#59645F"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/txtResultado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:background="#E3EEE8"
+                android:padding="16dp"
+                android:text="¡Bienvenido! Elige una opción para comenzar."
+                android:textColor="#18352E"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnCategorias"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#176B5B"
+                android:text="Ver categorías  ⋮"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/txtPlato"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#FFFFFF"
+                android:clickable="true"
+                android:focusable="true"
+                android:longClickable="true"
+                android:padding="20dp"
+                android:text="🍲  Locro de papa\n\nSopa cremosa con papa, queso y aguacate.\n\nMantén pulsado aquí para ver acciones del plato."
+                android:textColor="#26332E"
+                android:textSize="17sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Menú emergente: toca el botón.\nMenú contextual: mantén pulsado el plato.\nMenú de opciones: toca ⋮ en la barra superior."
+                android:textColor="#59645F"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
